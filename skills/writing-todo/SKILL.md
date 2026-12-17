@@ -80,7 +80,8 @@ does not move — nothing finished stays under *Not done*.
 
 ## The codes
 
-`AREA-NNN` — three or four letters for the subject area, three digits.
+`AREA-NNN` — three or four characters for the subject area, three digits. The
+first is a letter; a digit may follow it, as in the numeronym `A11Y`.
 
 **Rules, all of them non-negotiable:**
 
