@@ -15,11 +15,11 @@ import re
 import sys
 from pathlib import Path
 
-CODE = r"[A-Z][A-Z0-9]{2,3}-\d{3}"
+CODE = r"[A-Z][A-Z0-9]{1,3}-\d{3}"
 CODE_RE = re.compile(rf"`({CODE})`")
 BARE_CODE_RE = re.compile(rf"\b({CODE})\b")
 INDEX_ROW_RE = re.compile(rf"^\|\s*`({CODE})`\s*\|\s*([a-z]+)\s*\|\s*(.*?)\s*\|\s*$")
-AREA_ROW_RE = re.compile(r"^\|\s*`([A-Z][A-Z0-9]{2,3})`\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*$")
+AREA_ROW_RE = re.compile(r"^\|\s*`([A-Z][A-Z0-9]{1,3})`\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*$")
 ENTRY_RE = re.compile(rf"^- (\[( |x)\] )?`({CODE})`")
 RAISED_RE = re.compile(r"^\s+Raised \d{4}-\d{2}-\d{2}")
 LINE_REF_RE = re.compile(r"\b(?:at |on )?line \d+\b|\bdòng \d+\b", re.IGNORECASE)
